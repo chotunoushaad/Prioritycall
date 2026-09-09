@@ -1,0 +1,57 @@
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Gradle
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Kotlin, JVM & Memory Dumps
+.kotlin/
+jdk-*/
+*.hprof
+
+# Android Studio & IDE
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Local configuration & credentials (NEVER commit)
+local.properties
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+*.crt
+*.der
+*.pk8
+keystore/
+.env
+.env.*
+
+# Temporary, scratch, and drive sync files
+captures/
+.tmp.drivedownload/
+.tmp.driveupload/
+*.orig
+*.rej
+*.patch
+patch_*.py
+fix_*.py
+update_*.py
+
+# macOS / OS-specific
+.DS_Store
+Thumbs.db
+
+# NDK
+/obj/
+/libs/
+*.so
